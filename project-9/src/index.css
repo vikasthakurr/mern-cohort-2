@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink-950: #05080f;
+  --color-ink-900: #0a0f1a;
+  --color-ink-800: #111827;
+  --color-ink-700: #1b2434;
+  --color-ink-600: #2a3548;
+  --color-brand-400: #fcd34d;
+  --color-brand-500: #facc15;
+  --color-brand-600: #eab308;
+  --color-mint-400: #5fd3a0;
+  --color-mint-500: #34b883;
+}
+
+body {
+  margin: 0;
+  background: var(--color-ink-950);
+  color: #cbd5e1;
+  font-family: system-ui, "Segoe UI", Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
